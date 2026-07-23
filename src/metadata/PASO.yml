@@ -1,0 +1,28 @@
+# PURL configuration for http://purl.obolibrary.org/obo/PASO
+
+idspace: PASO
+base_url: /obo/PASO
+
+products:
+- PASO.owl: https://raw.githubusercontent.com/aleixpuigb/PASO-ontology/main/PASO.owl
+- PASO.obo: https://raw.githubusercontent.com/aleixpuigb/PASO-ontology/main/PASO.obo
+
+term_browser: ontobee
+example_terms:
+- PASO_0000000
+
+entries:
+
+- prefix: /releases/
+  replacement: https://raw.githubusercontent.com/aleixpuigb/PASO-ontology/v
+
+- prefix: /tracker/
+  replacement: https://github.com/aleixpuigb/PASO-ontology/issues
+
+- prefix: /about/
+  replacement: http://www.ontobee.org/ontology/PASO?iri=http://purl.obolibrary.org/obo/
+
+## generic fall-through, serve direct from github by default
+- prefix: /
+  replacement: https://raw.githubusercontent.com/aleixpuigb/PASO-ontology/main/
+
