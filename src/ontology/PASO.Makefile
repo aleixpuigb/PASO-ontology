@@ -49,8 +49,15 @@ $(IMPORTDIR)/bao_import.owl: $(MIRRORDIR)/bao.owl $(IMPORTDIR)/bao_terms.txt $(I
 ## 'BAO:0000015'". We add the same explicit `--add-prefix` so the CURIEs resolve to
 ## BAO's real IRIs -- the ones the imported BAO terms carry -- and the SubClassOf
 ## axioms line up with the import instead of dangling.
+## We also add an explicit `PASO:` prefix: since PASO-0001/2/3 (biochemical assay,
+## cell-based assay, functional assay) are only declared in PASO-edit.owl and not
+## loaded into this template's own (empty) ontology, ROBOT's Manchester-syntax
+## parser for the `SC %` directive cannot resolve bare `PASO:NNNNNNN` CURIEs
+## without a prefix mapping -- it fails with "MANCHESTER PARSE ERROR ... cannot be
+## parsed" otherwise, even though `PASO:` follows the standard OBO PURL pattern.
 $(COMPONENTSDIR)/subclasses.owl: $(TEMPLATEDIR)/subclasses.csv $(TMPDIR)/stamp-component-subclasses.owl
 	$(ROBOT) --add-prefix "BAO: http://www.bioassayontology.org/bao#BAO_" \
+		 --add-prefix "PASO: http://purl.obolibrary.org/obo/PASO_" \
 		 template --template $(TEMPLATEDIR)/subclasses.csv \
 		 $(ANNOTATE_CONVERT_FILE)
 .PRECIOUS: $(COMPONENTSDIR)/subclasses.owl
