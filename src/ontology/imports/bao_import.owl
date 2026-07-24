@@ -1,4 +1,5 @@
 Prefix(:=<http://purl.obolibrary.org/obo/PASO/imports/bao_import.owl#>)
+Prefix(BAO:=<http://www.bioassayontology.org/bao#BAO_>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
 Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
 Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
@@ -7,11 +8,1534 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/PASO/imports/bao_import.owl>
-<http://purl.obolibrary.org/obo/PASO/releases/2026-07-23/imports/bao_import.owl>
+<http://purl.obolibrary.org/obo/PASO/releases/2026-07-24/imports/bao_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <http://www.bioassayontology.org/bao/bao_complete.owl>)
-Annotation(owl:versionInfo "2026-07-23")
+Annotation(owl:versionInfo "2026-07-24")
 
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24432>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_51086>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CLO_0000001>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003674>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003824>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0006355>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0006915>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0008150>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0008219>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UO_0000051>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000006>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000011>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000015>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000019>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000026>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000035>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000040>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000045>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000046>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000049>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000065>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000073>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000074>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000075>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000076>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000077>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000082>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000084>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000090>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000091>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000094>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000096>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000098>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000100>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000123>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000125>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000126>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000127>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000129>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000134>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000141>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000143>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000152>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000159>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000164>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000165>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000167>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000171>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000175>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000178>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000179>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000180>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000181>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000201>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000202>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000217>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000218>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000219>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000221>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000222>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000269>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000279>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000282>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000287>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000291>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000325>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000347>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000348>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000349>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000356>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000366>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000409>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000423>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000427>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000431>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000450>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000451>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000452>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000466>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000550>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000551>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000582>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000588>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000657>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000776>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0001103>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0001106>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0001108>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002001>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002006>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002010>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002014>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002015>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002030>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002043>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002051>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002079>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002189>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002202>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002422>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002424>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002429>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002452>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002453>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002455>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002457>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002526>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002554>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002555>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002656>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002661>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002667>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002750>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002753>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002754>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002805>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002927>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002929>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002932>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002933>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002989>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002993>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002994>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003006>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003009>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003016>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003017>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003018>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003019>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003020>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003021>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003022>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003024>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003028>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003043>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003047>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003048>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003049>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003050>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003051>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003060>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003061>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003063>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003064>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003065>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003108>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003111>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003112>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003113>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003114>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003115>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003116>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003117>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003120>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0010044>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0010073>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0010074>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0010258>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0080004>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0190000>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000106>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000117>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000122>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000135>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000183>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000196>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000205>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000207>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000208>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000209>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000212>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000338>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000391>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000398>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000426>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000555>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000559>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000589>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000600>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0001105>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002000>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002004>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002009>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002586>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002659>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002660>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002665>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002739>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002767>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002800>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002848>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002871>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002872>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002874>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002897>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002921>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0002926>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0003102>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0003104>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0003105>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090002>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090004>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090005>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090006>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090012>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090013>))
+Declaration(ObjectProperty(owl:topObjectProperty))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0000195>))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0000300>))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0002666>))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0002788>))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0002811>))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0002813>))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0002817>))
+Declaration(DataProperty(<http://www.bioassayontology.org/bao#BAO_0002819>))
+Declaration(DataProperty(owl:topDataProperty))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
 Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
 
+############################
+#   Object Properties
+############################
 
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000106> (has marker)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000106> "has marker")
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000106> <http://www.bioassayontology.org/bao#BAO_0000122>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000117> (is substrate of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000117> "is substrate of")
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000117> <http://www.bioassayontology.org/bao#BAO_0002739>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000122> (is marker of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000122> "is marker of")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000135> (stains)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000135> "stains")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000183> (has concentration unit)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000183> "has concentration unit")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000183> <http://www.bioassayontology.org/bao#BAO_0002874>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000196> (has mode of action)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000196> "has mode of action")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000196> owl:topObjectProperty)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000205> (has assay format)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000205> "has assay format")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000205> owl:topObjectProperty)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000205> <http://www.bioassayontology.org/bao#BAO_0000555>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000207> (has detection method)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000207> "has detection method")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000207> owl:topObjectProperty)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000207> <http://www.bioassayontology.org/bao#BAO_0000600>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000208> (has endpoint)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000208> "has endpoint")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000208> owl:topObjectProperty)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000208> <http://www.bioassayontology.org/bao#BAO_0000559>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000209> (has measure group)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000209> "has measure group")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000209> owl:topObjectProperty)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000209> <http://www.bioassayontology.org/bao#BAO_0000426>)
+ObjectPropertyDomain(<http://www.bioassayontology.org/bao#BAO_0000209> <http://www.bioassayontology.org/bao#BAO_0000015>)
+ObjectPropertyRange(<http://www.bioassayontology.org/bao#BAO_0000209> <http://www.bioassayontology.org/bao#BAO_0000040>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000212> (has assay method)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000212> "has assay method")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000212> owl:topObjectProperty)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000212> <http://www.bioassayontology.org/bao#BAO_0000391>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000338> (has concentration)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000338> "has concentration")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000338> owl:topObjectProperty)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000391> (is assay method of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000391> "is assay method of")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000391> owl:topObjectProperty)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000398> (is regulated by)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000398> "is regulated by")
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000398> <http://www.bioassayontology.org/bao#BAO_0000589>)
+DisjointObjectProperties(<http://www.bioassayontology.org/bao#BAO_0000398> <http://www.bioassayontology.org/bao#BAO_0000589>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000426> (is measure group of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000426> "is measure group of")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000426> owl:topObjectProperty)
+ObjectPropertyDomain(<http://www.bioassayontology.org/bao#BAO_0000426> <http://www.bioassayontology.org/bao#BAO_0000040>)
+ObjectPropertyRange(<http://www.bioassayontology.org/bao#BAO_0000426> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000555> (is assay format of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000555> "is assay format of")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000555> owl:topObjectProperty)
+ObjectPropertyDomain(<http://www.bioassayontology.org/bao#BAO_0000555> <http://www.bioassayontology.org/bao#BAO_0000019>)
+ObjectPropertyRange(<http://www.bioassayontology.org/bao#BAO_0000555> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000559> (is endpoint of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000559> "is endpoint of")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000589> (is regulator of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000589> "is regulator of")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0000600> (is detection method of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000600> "is detection method of")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0001105> (based on normalization)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0001105> "based on normalization")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002000> (has measured entity)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002000> "has measured entity")
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0002000> <http://www.bioassayontology.org/bao#BAO_0002660>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002004> (has cell line)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002004> "has cell line")
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0002004> <http://www.bioassayontology.org/bao#BAO_0002800>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002009> (involves biological process)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002009> "involves biological process")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002586> (is indicator of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002586> "is indicator of")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002659> (encodes)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002659> "encodes")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002660> (is measured entity of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002660> "is measured entity of")
+SubObjectPropertyOf(<http://www.bioassayontology.org/bao#BAO_0002660> owl:topObjectProperty)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002665> (uses as substrate)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002665> "uses as substrate")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002739> (has substrate)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002739> "has substrate")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002767> (is binding site of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002767> "is binding site of"@en)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0002767> <http://www.bioassayontology.org/bao#BAO_0003104>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002800> (is cell line of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002800> "is cell line of"@en)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002848> (has associated disease)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002848> "has associated disease"@en)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002871> (is role of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002871> "is role of"@en)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0002871> <http://www.bioassayontology.org/bao#BAO_0003102>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002872> (is unit of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002872> "is unit of"@en)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0002872> <http://www.bioassayontology.org/bao#BAO_0002874>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002874> (has unit)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002874> "has unit"@en)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002897> (has preparation method)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002897> "has preparation method"@en)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002921> (has organism)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002921> "has organism"@en)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0002926> (is transfected into)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002926> "is transfected into"@en)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0003102> (has role)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003102> "has role")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0003104> (has binding site)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003104> "has binding site")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0003105> (has function)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003105> "has function")
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0090002> (part of)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0090002> "part of"@en)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0090002> <http://www.bioassayontology.org/bao#BAO_0090004>)
+TransitiveObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090002>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0090004> (has part)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0090004> "has part"@en)
+TransitiveObjectProperty(<http://www.bioassayontology.org/bao#BAO_0090004>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0090005> (derives into)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0090005> "derives into"@en)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0090005> <http://www.bioassayontology.org/bao#BAO_0090006>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0090006> (derives from)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0090006> "derives from"@en)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0090012> (has participant)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0090012> "has participant"@en)
+InverseObjectProperties(<http://www.bioassayontology.org/bao#BAO_0090012> <http://www.bioassayontology.org/bao#BAO_0090013>)
+
+# Object Property: <http://www.bioassayontology.org/bao#BAO_0090013> (participates in)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0090013> "participates in"@en)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0000195> (has percent response value)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000195> "has percent response value")
+SubDataPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000195> owl:topDataProperty)
+FunctionalDataProperty(<http://www.bioassayontology.org/bao#BAO_0000195>)
+DataPropertyRange(<http://www.bioassayontology.org/bao#BAO_0000195> xsd:float)
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0000300> (has DNA sequence)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000300> "has DNA sequence"@en)
+SubDataPropertyOf(<http://www.bioassayontology.org/bao#BAO_0000300> <http://www.bioassayontology.org/bao#BAO_0002819>)
+FunctionalDataProperty(<http://www.bioassayontology.org/bao#BAO_0000300>)
+DataPropertyDomain(<http://www.bioassayontology.org/bao#BAO_0000300> <http://www.bioassayontology.org/bao#BAO_0000269>)
+DataPropertyRange(<http://www.bioassayontology.org/bao#BAO_0000300> xsd:string)
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0002666> (has concentration value)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002666> "has concentration value")
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0002788> (has passage number)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002788> "has passage number"@en)
+DataPropertyRange(<http://www.bioassayontology.org/bao#BAO_0002788> xsd:int)
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0002811> (has cell count)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002811> "has cell count"@en)
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0002813> (has copy number)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002813> "This describes the number of repeats of an entity (e.g., artificial regulatory element, cDNA, etc.) present in a DNA construct.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002813> "has copy number"@en)
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0002817> (has sequence)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002817> "has sequence"@en)
+
+# Data Property: <http://www.bioassayontology.org/bao#BAO_0002819> (has nucleic acid sequence)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002819> "has nucleic acid sequence"@en)
+SubDataPropertyOf(<http://www.bioassayontology.org/bao#BAO_0002819> <http://www.bioassayontology.org/bao#BAO_0002817>)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_24432> (biological role)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_24432> "A role played by the molecular entity or part thereof within a biological context.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_24432> "biological role")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_24432> <http://www.bioassayontology.org/bao#BAO_0002929>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_51086> (chemical role)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_51086> "A role played by the molecular entity or part thereof within a chemical context.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_51086> "chemical role")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_51086> <http://www.bioassayontology.org/bao#BAO_0002929>)
+
+# Class: <http://purl.obolibrary.org/obo/CLO_0000001> (cell line cell)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CLO_0000001> "A cultured cell that is part of a cell line - a stable and homogeneous population of cells with a common biological origin and propagation history in culture"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CLO_0000001> "A cultured cell that is part of a cell line - a stable and homogeneous population of cells with a common biological origin and propagation history in culture
+")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CLO_0000001> "cell line cell")
+SubClassOf(<http://purl.obolibrary.org/obo/CLO_0000001> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0003674> (<http://purl.obolibrary.org/obo/GO_0003674>)
+
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0003674> <http://www.bioassayontology.org/bao#BAO_0003117>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0003824> (catalytic activity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0003824> "Catalysis of a biochemical reaction at physiological temperatures. In biologically catalyzed reactions, the reactants are known as substrates, and the catalysts are naturally occurring macromolecular substances known as enzymes. Enzymes possess specific binding sites for substrates, and are usually composed wholly or largely of protein, but RNA that has catalytic activity (ribozyme) is often also regarded as enzymatic.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0003824> "catalytic activity")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0003824> <http://purl.obolibrary.org/obo/GO_0003674>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0006355> (regulation of transcription, DNA-templated)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0006355> "Any process that modulates the frequency, rate or extent of cellular DNA-templated transcription.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0006355> "regulation of transcription, DNA-templated")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0006355> <http://purl.obolibrary.org/obo/GO_0008150>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0006915> (apoptotic process)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0006915> "A programmed cell death process which begins when a cell receives an internal (e.g. DNA damage) or external signal (e.g. an extracellular death ligand), and proceeds through a series of biochemical events (signaling pathway phase) which trigger an execution phase. The execution phase is the last step of an apoptotic process, and is typically characterized by rounding-up of the cell, retraction of pseudopodes, reduction of cellular volume (pyknosis), chromatin condensation, nuclear fragmentation (karyorrhexis), plasma membrane blebbing and fragmentation of the cell into apoptotic bodies. When the execution phase is completed, the cell has died.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0006915> "apoptotic process")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0006915> <http://purl.obolibrary.org/obo/GO_0008150>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0008150> (<http://purl.obolibrary.org/obo/GO_0008150>)
+
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0008150> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0008219> (cell death)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0008219> "Any biological process that results in permanent cessation of all vital functions of a cell. A cell should be considered dead when any one of the following molecular or morphological criteria is met: (1) the cell has lost the integrity of its plasma membrane; (2) the cell, including its nucleus, has undergone complete fragmentation into discrete bodies (frequently referred to as apoptotic bodies). The cell corpse (or its fragments) may be engulfed by an adjacent cell in vivo, but engulfment of whole cells should not be considered a strict criteria to define cell death as, under some circumstances, live engulfed cells can be released from phagosomes (see PMID:18045538).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0008219> "cell death")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0008219> <http://purl.obolibrary.org/obo/GO_0008150>)
+
+# Class: <http://purl.obolibrary.org/obo/UO_0000051> (concentration unit)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/UO_0000051> "A unit which represents a standard measurement of how much of a given substance there is mixed with another substance.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UO_0000051> "concentration unit")
+SubClassOf(<http://purl.obolibrary.org/obo/UO_0000051> <http://www.bioassayontology.org/bao#BAO_0000077>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000006> (percent cytotoxicity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000006> "It is a measure of the number of dead cells in a culture well. We consider it as a subclass of 'percent inhibition', because cell death is induced by inhibition of vital cellular processes and percent cytotoxicity increases as the number of dead cells increases.  It can be estimated in the compound treated wells in comparison to vehicle-treated control wells and is expressed as a percent. The compound treatment is preferably performed in a short window of time to avoid masking the effect due to cell proliferation.
+Compound cytotoxicity is an important parameter to measure when developing potential human therapeutics. Cytotoxicity is determined as a measure of radioisotope (3H thymidine or 51Cr) release, lactate dehydrogenase release from damaged cells, tetrazolium salt and alamar blue reduction, fluorescent dyes that selectively stain live or dead cells, and decrease in ATP content. ATP levels are detected using a luminescence based assay kit such as CellTiter-Glo (Promega). ATP values higher than controls indicate proliferation and cultures with ATP concentrations lower than controls indicate cytotoxicity.
+
+Percent cytotoxicity = 100-percent viability")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000006> "percent cytotoxicity")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000006> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000201> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000090>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000090>) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000195> xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000006> <http://www.bioassayontology.org/bao#BAO_0000201>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000011> (nucleic acid)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000011> "nucleic acid")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000011> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000011> <http://www.bioassayontology.org/bao#BAO_0003111>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000015> (bioassay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000015> "A set of instructions, methodology, operations, required reagents, instruments to carry out experiments for the purpose of testing the effect of a perturbing agent in a biological model system, measuring one or multiple effect(s) of the agent facilitated by an assay design method translate the perturbation into a detectable signal to arrive at one or multiple endpoint(s) that quantify or qualify the extent of the perturbation.  Bioassay is described by multiple bioassay components: assay format, biology (biological participants in various role and processes), design method, physical detection method / technology, screened entity, and endpoint. Bioassay includes one or multiple measure groups to describe panel, profiling, multiparametric (or multiplexed) assays (assays that measure more than one effect of the perturbagen on the system that is screened).")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000015> "bioassay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000015> <http://www.bioassayontology.org/bao#BAO_0003112>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000015> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003043> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0002001>))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000015> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003111> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0003064>))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000015> ObjectMinCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000209> <http://www.bioassayontology.org/bao#BAO_0000040>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000019> (assay format)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000019> "Assay format is a conceptualization of assays based on the biological and / or chemical features of the experimental system. For example assay formats include biochemical assays - referring to assays with purified protein, cell-based - referring to assays in whole cells, or organism-based - referring to assays performed in an organism.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000019> "assay format")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000019> <http://www.bioassayontology.org/bao#BAO_0003113>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000019> ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000555> <http://www.bioassayontology.org/bao#BAO_0000015>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000026> (bioassay specification)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000026> "Description of an experiment carried out for the purpose of screening a perturbing agent in a biological system, measuring the effect of the agents using specified technology, and arriving at endpoints that satisfy particular criteria.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000026> "bioassay specification")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000026> <http://www.bioassayontology.org/bao#BAO_0003112>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000035> (physical detection method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000035> "The physical method (technology) used to measure / readout the effect caused by a perturbagen in the assay environment.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000035> "physical detection method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000035> <http://www.bioassayontology.org/bao#BAO_0002753>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000040> (measure group)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000040> "Measure group is used to group and link multiple (different) sets of experimental results to one bioassay. Measure groups thus facilitate the description of multiparametric (or multiplexed) assays, that measure more than one effect of the perturbagen on the system that is screened. It also facilitate the definition of panel and profiling assays, e.g. assays that test compounds against multiple (protein) targets.
+Compare definition of bioassay.
+Measure group links to those classes that can vary among different measurements of a panel assay, profiling assay, multiparametric assay, e.g. target, assay design method, physical detection method, endpoint. Measure group is also used to define derived endpoints, for example concentration-response endpoints obtained by curve fitting a set of results from the same compound tested in the same assay at different concentrations.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000040> "measure group")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000207> <http://www.bioassayontology.org/bao#BAO_0000035>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000208> <http://www.bioassayontology.org/bao#BAO_0000179>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000212> <http://www.bioassayontology.org/bao#BAO_0002202>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> <http://www.bioassayontology.org/bao#BAO_0000076>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003043> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0002001>))) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003111> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0003064>))) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000426> <http://www.bioassayontology.org/bao#BAO_0000015>)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> <http://www.bioassayontology.org/bao#BAO_0003112>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000207> <http://www.bioassayontology.org/bao#BAO_0000035>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000208> <http://www.bioassayontology.org/bao#BAO_0000179>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000212> <http://www.bioassayontology.org/bao#BAO_0002202>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> <http://www.bioassayontology.org/bao#BAO_0000076>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003043> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0002001>))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003111> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0003064>))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000040> ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000426> <http://www.bioassayontology.org/bao#BAO_0000015>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000045> (luminescence method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000045> "The emission of light from a substance that occurs from an electronically excited state which is reached either by a physical, mechanical, or chemical mechanism.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000045> "luminescence method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000045> <http://www.bioassayontology.org/bao#BAO_0000035>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000046> (fluorescence method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000046> "Detection techniques that use the principles of fluorescence, whereby incident light excites a fluorophore which then emits light at lower energy (higher wavelength). The emitted light is typically from the visible portion of the UV-Visible spectrum.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000046> "fluorescence method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000046> <http://www.bioassayontology.org/bao#BAO_0000035>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000049> (spectrophotometry method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000049> "Spectrophotometry involves the use of a spectrophotometer to measure the amount of light that a sample absorbs. The instrument operates by passing a beam of light through a sample and measuring the intensity of light reaching a detector.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000049> "spectrophotometry method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000049> <http://www.bioassayontology.org/bao#BAO_0000035>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000065> (percent inhibition normalization)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000065> "Data normalization obtained by dividing the difference of mean of the positive controls and sample measurement by the difference of the mean of the positive controls and mean of the negative control.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000065> "percent inhibition normalization")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000065> <http://www.bioassayontology.org/bao#BAO_0002750>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000073> (phospholipid redistribution estimation)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000073> "In a viable cell, the phospholipid, phosphatidyl serine (PS) is localized on the inner leaflet of the cell membrane facing the cytosol. When the cell is undergoing apoptosis, the cell membrane loses its phospholipid asymmetry and exposes PS on the outer layer of the membrane. Annexin V specifically binds PS. Hence, apoptotic cells can be detected by staining with FITC conjugated Annexin V followed by flow cytometry. ")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000073> "phospholipid redistribution estimation")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000073> <http://www.bioassayontology.org/bao#BAO_0000127>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000074> (mode of action)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000074> "This refers to the effect of the perturbagen on the target of an assay, whether it brings about inhibition, activation, cytotoxicity, etc. ")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000074> "mode of action")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000074> <http://www.bioassayontology.org/bao#BAO_0003115>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000075> (endpoint normalization method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000075> "Two kinds of inference errors can occur after screening at single perturbagen concentration: false positives and false negatives. To correct for this, the raw data is normalized using different statistical correction methods, namely, normalized percent distribution, Z-score, B-score, etc to derive at these endpoints.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000075> "endpoint normalization method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000075> <http://www.bioassayontology.org/bao#BAO_0002754>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000076> (screened entity)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000076> "screened entity")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000076> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0002932>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000076> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000076> <http://www.bioassayontology.org/bao#BAO_0003120>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000077> (unit of measurement)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000077> "It is the definite magnitude of a physical quantity or of time. It has a quantity and a unit associated with it.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000077> "unit of measurement")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000077> <http://www.bioassayontology.org/bao#BAO_0003115>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000082> (percent response)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000082> "Percent increase or decrease of a predefined stimulus. Unit of Measure is always % when normalized to the dynamic range of the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000082> "percent response")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000082> <http://www.bioassayontology.org/bao#BAO_0000181>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000084> (ligand function mode of action)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000084> "Data measuring the biological effect of a compound, e.g. % cell death, activation of reporter gene expression, inhibition of enzyme activity, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000084> "ligand function mode of action")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000084> <http://www.bioassayontology.org/bao#BAO_0000074>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000090> (cytotoxicity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000090> "It is the toxic or cell-death inducing property of a perturbagen. Known cytotoxic agents mediate cell death commonly by necrosis, apoptosis, or autophagy. Cytotoxicity can be detected by measuring various aspects of the death process: e.g. membrane permeability, ATP concentration, DNA fragmentation, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000090> "cytotoxicity")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000090> <http://www.bioassayontology.org/bao#BAO_0080004>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000091> (inhibition)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000091> "Reduction of a predefined stimulus. Unit of Measure is always % when normalized to the dynamic range of the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000091> "inhibition")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000091> <http://www.bioassayontology.org/bao#BAO_0000084>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000094> (growth inhibition)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000094> "Growth reduction of a predefined stimulus. Unit of Measure is always % when normalized to the dynamic range of the assay. 
+As a measure of viable or proliferating cells, different researchers measure different parameters, namely, protein content (by sulforhodamine B staining followed by absorbance measurement), mitochondrial dehydrogenase activity (by 3-(4,5-dimethylthiazol-2-yl)-2,5-diphenyl tetrasodium bromide, known as MTT staining followed by absorbance measurement), expression of proliferation associated antigens (by immunostaining for Ki-67), and ATP content (by using CellTiter-Glo reagent (Promega) followed by luminescence measurement.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000094> "growth inhibition")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000094> <http://www.bioassayontology.org/bao#BAO_0000091>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000096> (percent growth inhibition)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000096> "% growth reduction of a predefined stimulus. Unit of Measure is always % when normalized to the dynamic range of the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000096> "percent growth inhibition")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000096> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000201> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000094>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000094>) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000195> xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000096> <http://www.bioassayontology.org/bao#BAO_0000201>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000098> (screening concentration)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000098> "The concentration of a perturbagen used in an assay to elicit the biological effect or perturbation. This typically assumes uniform / equal distribution of the perturbagen / compound in the assay system (typically a screening well).")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000098> "screening concentration")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000098> <http://www.bioassayontology.org/bao#BAO_0000180>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000100> (small-molecule physicochemical format)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000100> "Assays in which the physical and chemical properties of perturbagens are measured, namely, aqueous solubility, octanol water partition, cell permeability models, for e.g.  Caco2 cells, parallel artificial membrane permeability assay (PAMPA), etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000100> "small-molecule physicochemical format")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000100> <http://www.bioassayontology.org/bao#BAO_0000019>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000123> (binding assessment method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000123> "Binding reporter technology is used to quantitate the interactions between two molecules, e.g. perturbagen-protein, protein-protein, protein-DNA, etc.
+The technologies used are radioligand binding, resonance energy transfer, fluorescence polarization, protein fragment complementation assay, and several label-free methods, including surface plasmon resonance, impedance, nuclear magnetic resonance, X-ray diffraction, isothermal titration calorimetry, mass spectrometry, etc.
+")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000123> "binding assessment method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000123> <http://www.bioassayontology.org/bao#BAO_0002202>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000125> (reporter gene method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000125> "Inducible reporter technologies involve the use of a reporter gene to study the effect of perturbagens on gene expression. Some reporter genes can be easily detected, e.g. green fluorescence protein, and others function as selectable markers, e.g. antibiotic resistance.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000125> "reporter gene method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000125> <http://www.bioassayontology.org/bao#BAO_0003024>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000126> (molecular redistribution determination method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000126> "The technologies used to measure the distribution of organelles and molecules within the cell (proteins, second messengers, metal ions, dyes, etc). This is generally visualized by microscopy.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000126> "molecular redistribution determination method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000126> <http://www.bioassayontology.org/bao#BAO_0002202>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000127> (viability measurement method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000127> "Compound cytotoxicity is an important parameter to measure when developing potential human therapeutics. Cytotoxicity is determined as a measure of radioisotope (3H thymidine or 51Cr) release, lactate dehydrogenase release from damaged cells, tetrazolium salt and alamar blue reduction, fluorescent dyes that selectively stain live or dead cells, and decrease in ATP content. The viability reporter technologies measure cell life or death by quantitating ATP content, caspase activity, membrane potential, and so on.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000127> "viability measurement method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000127> <http://www.bioassayontology.org/bao#BAO_0002202>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000129> (immunoassay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000129> "It measures the concentration of a substance in a solution based on the specific binding of an antibody to that substance, which produces a measurable signal. The signal measured depends on the label that is associated with this interaction, namely radioactive element (in radioimmunoassays), fluorescent, phosphorescent and chemiluminescent dyes, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000129> "immunoassay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000129> <http://www.bioassayontology.org/bao#BAO_0000123>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000129> <http://www.bioassayontology.org/bao#BAO_0000126>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000134> (ELISA)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000134> "Enzyme linked immunosorbent assay or ELISA is used to detect the presence of a particular protein, either an antigen or antibody in the sample such as a body fluid.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000134> "ELISA")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000134> <http://www.bioassayontology.org/bao#BAO_0000466>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000141> (Luciferin 4-monooxygenase)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000141> "An oxidative enzyme that catalyzes the conversion of luciferin to oxyluciferin with the concomitant emission of light (luminescence).")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000141> "Luciferin 4-monooxygenase")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000141> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000291> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002665> <http://www.bioassayontology.org/bao#BAO_0000776>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002665> <http://www.bioassayontology.org/bao#BAO_0003108>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0002001> <http://www.bioassayontology.org/bao#BAO_0002030> <http://www.bioassayontology.org/bao#BAO_0003061>))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000141> <http://www.bioassayontology.org/bao#BAO_0000291>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000143> (percent control)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000143> "Percent control is the response relative to a reference state, typically to a high control. For example it can describe (remaining) activity of a kinase (or e.g. kinase bound to substrate).  Percent control could also quantify an inhibitory action depending on control and assay method.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000143> "percent control")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000143> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000082> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000084>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0001105> <http://www.bioassayontology.org/bao#BAO_0000431>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000084>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0001105> <http://www.bioassayontology.org/bao#BAO_0000431>) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000195> xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000143> <http://www.bioassayontology.org/bao#BAO_0000082>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000152> (luciferase induction)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000152> "Luciferase gene is attached to the regulatory sequence of a gene of interest. The effect of a perturbagen on the expression of the gene of interest could be easily measured by the detection of light emitted as a product the luciferase reaction.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000152> "luciferase induction")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000152> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000125> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000207> <http://www.bioassayontology.org/bao#BAO_0000045>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002000> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000141> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002739> <http://www.bioassayontology.org/bao#BAO_0000776>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0003061>)))) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003047> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000398> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0003021> <http://www.bioassayontology.org/bao#BAO_0003022>))))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000152> <http://www.bioassayontology.org/bao#BAO_0000125>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000159> (chromatin condensation visualization)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000159> "Chromatin condensation is one of the morphological changes that occur during apoptosis. It is also known as pyknosis and can be visualized by staining with dyes followed by microscopy.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000159> "chromatin condensation visualization")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000159> <http://www.bioassayontology.org/bao#BAO_0000127>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000164> (ATP quantitation)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000164> "ATP levels are an indicator of viable cell number. ATP values higher than controls (untreated cells) indicate proliferation and cultures with ATP concentrations lower than controls indicate cytotoxicity. ATP levels can be measured using different commercial kits.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000164> "ATP quantitation")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000164> <http://www.bioassayontology.org/bao#BAO_0000127>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000165> (caspase activity determination)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000165> "Caspases are cysteine proteases which play an important role in apoptosis. They are synthesized and stored in cells as inactive procaspases. Once apoptosis is initiated in a cell, the procaspases get activated by proteolytic cleavage. This sets in motion a caspase cascade, which leads to the activation of proteins involved in the chromatin fragmentation and finally culminates in cell death.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000165> "caspase activity determination")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000165> <http://www.bioassayontology.org/bao#BAO_0000127>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000165> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000207> <http://www.bioassayontology.org/bao#BAO_0000450>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000165> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002000> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003049> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002739> <http://www.bioassayontology.org/bao#BAO_0003050>))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000165> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> <http://www.bioassayontology.org/bao#BAO_0003050>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000167> (membrane permeability assessment)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000167> "Live cells with intact membranes have the ability to exclude dyes that easily penetrate dead or damaged cells. Examples of the dyes include propidium iodide, 7-amino actinomycin D, and trypan blue. Cells stained with the former two can be quantified by flow cytometry, while the latter is by manual counting using hemocytometer.   ")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000167> "membrane permeability assessment")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000167> <http://www.bioassayontology.org/bao#BAO_0000127>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000167> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> <http://www.bioassayontology.org/bao#BAO_0003051>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000171> (lipid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000171> "Lipids are a group of naturally occurring organic compounds that are soluble in nonpolar organic solvents, but insoluble in water. Examples include fatty acids, triglycerides, phospholipids, etc. Lipids function to store energy, form a component of cell membrane and as signaling molecules.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000171> "lipid")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000171> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000171> <http://www.bioassayontology.org/bao#BAO_0003111>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000175> (protein)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000175> "A protein or polypeptide is a long polymer of amino acids joined together by peptide bonds. The sequence of the amino acids is defined by the genetic code.
+Here, a protein is a perturbagen whereby its ability to modulate a physiological process or a disease pathology is assessed.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000175> "protein")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000175> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000175> <http://www.bioassayontology.org/bao#BAO_0003111>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000175> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002897> <http://www.bioassayontology.org/bao#BAO_0000356>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000175> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090004> <http://www.bioassayontology.org/bao#BAO_0000325>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000178> (screening campaign)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000178> "Screening campaign incudes a sequence of (assay) experiments performed to identify a compound (or a series of compounds) with a specific function and it is desirable to have a known mechanism of action. It includes primary (screening at single concentration), secondary, and confirmatory (dose response) screens, structure activity relationship (SAR) studies, lead optimization, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000178> "screening campaign")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000178> <http://www.bioassayontology.org/bao#BAO_0002933>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000179> (endpoint)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000179> "The endpoint is a quantitive or qualitative interpretable standardized representation of a perturbation (a change from a defined reference state of a \"closed\" model system) that is measured by the bioassay.  An endpoint consists of a series of data points, one for each perturbing agent (screened entity) tested the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000179> "endpoint")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000179> <http://www.bioassayontology.org/bao#BAO_0003115>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000179> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000559> <http://www.bioassayontology.org/bao#BAO_0000040>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000180> (concentration endpoint)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000180> "It can refer to the screening concentration (for example in a primary assay) or it can be a concentration at which the perturbagen mediates a defined response, such as IC50 or EC50. It always has one value and a concentration unit.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000180> "concentration endpoint")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000180> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000179> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000183> <http://purl.obolibrary.org/obo/UO_0000051>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000183> <http://purl.obolibrary.org/obo/UO_0000051>) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0002666> xsd:float)))
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000180> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000179> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000183> <http://www.bioassayontology.org/bao#BAO_0190000>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000183> <http://www.bioassayontology.org/bao#BAO_0190000>) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0002666> xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000180> <http://www.bioassayontology.org/bao#BAO_0000179>)
+DisjointClasses(<http://www.bioassayontology.org/bao#BAO_0000180> <http://www.bioassayontology.org/bao#BAO_0000181>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000181> (response endpoint)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000181> "Reporting the extent / magnitude of the perturbation (induced by the perturbagen) such as percent inhibition. Response-type endpoints would typically be obtained from a single concentration perturbagen measurement.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000181> "response endpoint")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000181> <http://www.bioassayontology.org/bao#BAO_0000179>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000181> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000338> <http://www.bioassayontology.org/bao#BAO_0000098>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000338> <http://www.bioassayontology.org/bao#BAO_0000098>)))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000201> (percent inhibition)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000201> "Percent decrease of a measureable response as a consequence of compound treatment.  Unit of Measure is always % when normalized to the dynamic range of the assay. Percent inhibition is expressed relative to a positive control (which results in total inhibition).")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000201> "percent inhibition")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000201> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000082> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000091>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0001105> <http://www.bioassayontology.org/bao#BAO_0000065>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000091>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0001105> <http://www.bioassayontology.org/bao#BAO_0000065>) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000195> xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000201> <http://www.bioassayontology.org/bao#BAO_0000082>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000202> (percent cell viability)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000202> "It is a measure of living cells in a culture well. Unit of Measure is always % when normalized to the dynamic range of the assay. It can be estimated in the compound treated wells in comparison to vehicle-treated control wells and is expressed as a percent.
+Viability is determined by measuring tetrazolium salt and alamar blue reduction, staining with selective fluorescent dyes, or ATP content. ATP levels are detected using a luminescence based assay kit such as CellTiter-Glo (Promega). ATP values higher than controls indicate proliferation and cultures with ATP concentrations lower than controls indicates cytotoxicity.
+Percent viability = 100-percent cytotoxicity")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000202> "percent cell viability")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000202> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0001103> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0000090> <http://www.bioassayontology.org/bao#BAO_0000094>)) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0000090> <http://www.bioassayontology.org/bao#BAO_0000094>)) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000195> xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000202> <http://www.bioassayontology.org/bao#BAO_0001103>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000217> (biochemical format)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000217> "It is an in vitro format used to measure the activity of a biological macromolecule, either a purified protein or a nucleic acid. It is most often a homogeneous assay type, but can be heterogeneous if a solid phase such as beads is used to immobilize the macromolecule.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000217> "biochemical format")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000217> <http://www.bioassayontology.org/bao#BAO_0000019>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000218> (organism-based format)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000218> "Involves the use of a living organism, either single or multi-celled, and is a heterogeneous assay type.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000218> "organism-based format")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000218> <http://www.bioassayontology.org/bao#BAO_0000019>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000218> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002921> <http://www.bioassayontology.org/bao#BAO_0000551>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000219> (cell based format)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000219> "Involves the use of living cells of eukaryotic origin, derived from a multicellular organism, and is a heterogeneous assay type. Typically, this refers to permanent (immortal) cell lines, or primary cells, or some form of stem cells. This is distinct from a single-celled organism-based format (classically bacteria or yeast).")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000219> "cell-based format")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000219> "cell based format")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000219> <http://www.bioassayontology.org/bao#BAO_0000019>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000219> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002004> <http://purl.obolibrary.org/obo/CLO_0000001>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000221> (tissue-based format)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000221> "Involves the use of a tissue derived from a living organism and is a heterogeneous assay type.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000221> "tissue-based format")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000221> <http://www.bioassayontology.org/bao#BAO_0000019>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000222> (generic hydrolase)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000222> "Includes all hydrolases except phosphatases and proteases.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000222> "generic hydrolase")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000222> <http://www.bioassayontology.org/bao#BAO_0000287>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000269> (DNA)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000269> "DNA or deoxyribonucleic acid is the genetic material in all the living things, and some viruses. It is a polymer of nucleotides, with a backbone made of deoxyribose sugar and phosphate groups joined together by ester bonds.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000269> "DNA")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000269> <http://www.bioassayontology.org/bao#BAO_0000011>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000269> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0003063>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000269> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090004> <http://www.bioassayontology.org/bao#BAO_0000582>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000269> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090004> <http://www.bioassayontology.org/bao#BAO_0003018>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000269> DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000300> xsd:string))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000279> (enzyme)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000279> "Enzymes are biological catalysts involved in important pathways that allow chemical reactions to occur at higher rates (velocities) than would be possible without the enzyme. Enzymes are generally globular proteins that have one or more substrate binding sites.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000279> "enzyme")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000279> <http://www.bioassayontology.org/bao#BAO_0000175>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000279> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003105> <http://purl.obolibrary.org/obo/GO_0003824>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000282> (transcription factor)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000282> "It is a protein that binds to a specific sequence of DNA (upstream of the genes that it regulates) and regulates gene expression.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000282> "transcription factor")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000282> <http://www.bioassayontology.org/bao#BAO_0000175>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000287> (hydrolase)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000287> "Formation of two products from a substrate by hydrolysis.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000287> "hydrolase")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000287> <http://www.bioassayontology.org/bao#BAO_0000279>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000291> (oxidoreductase)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000291> "To catalyze oxidation/reduction reactions; transfer of H and O atoms or electrons from one substance to another.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000291> "oxidoreductase")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000291> <http://www.bioassayontology.org/bao#BAO_0000279>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000325> (peptide)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000325> "Peptide is a short polymer of amino acids, which is generally <50 amino acids long.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000325> "peptide")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000325> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000325> <http://www.bioassayontology.org/bao#BAO_0003111>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000347> (50 percent inhibition)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000347> "50% reduction of a predefined stimulus. Unit of Measure is always % when normalized to the dynamic range of the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000347> "50 percent inhibition")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000347> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000201> DataHasValue(<http://www.bioassayontology.org/bao#BAO_0000195> "50.0"^^xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000347> <http://www.bioassayontology.org/bao#BAO_0000201>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000348> (80 percent inhibition)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000348> "80% reduction of a predefined stimulus. Unit of Measure is always % when normalized to the dynamic range of the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000348> "80 percent inhibition")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000348> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000201> DataHasValue(<http://www.bioassayontology.org/bao#BAO_0000195> "80.0"^^xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000348> <http://www.bioassayontology.org/bao#BAO_0000201>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000349> (50 percent cell viability)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000349> "Assay has 50% living cells. Unit of Measure is always % when normalized to the dynamic range of the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000349> "50 percent cell viability")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000349> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000202> DataHasValue(<http://www.bioassayontology.org/bao#BAO_0000195> "50.0"^^xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000349> <http://www.bioassayontology.org/bao#BAO_0000202>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000356> (protein preparation method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000356> "This describes the method by which a protein is purified from its source.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000356> "protein preparation method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000356> <http://www.bioassayontology.org/bao#BAO_0002014>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000366> (cell-free format)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000366> "This originates from a cell, but does not use intact (live) cells; does not include biochemical assays, which is one of the major formats that is categorized separately. It is most often a homogeneous assay type, but can be heterogeneous if a solid phase such as beads are used to immobilize the components.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000366> "cell-free format")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000366> <http://www.bioassayontology.org/bao#BAO_0000019>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000409> (assay measurement type)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000409> "This describes whether a change in an assay is measured once at one fixed end-point or over a  period of time at several time points.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000409> "assay measurement type")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000409> <http://www.bioassayontology.org/bao#BAO_0000026>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000423> (mitochondrial membrane potential assessment)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000423> "Activity of the mitochondrial respiratory chain results in the generation of a proton gradient which consists of two components: a membrane potential and a pH gradient. Disruption of delta-psi has been shown to be one of the first intracellular changes following the onset of apoptosis. Delta-psi is generally quantitated by staining with specific dyes whose binding is dependent on the potential and less commonly, by electrophysiological techniques.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000423> "mitochondrial membrane potential assessment")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000423> <http://www.bioassayontology.org/bao#BAO_0000127>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000427> (label free method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000427> "It allows the detection of binding interactions and cell-based reactions without the need to use conventional labels, e.g., fluorescent probes. The advantages include the ability to measure a) functional activity without modifying the binding partners with labels, b) binding interactions independent of functional activity, and c) cell-Based GPCR assays without the need for engineering cell-lines to over-express given receptors.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000427> "label free method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000427> <http://www.bioassayontology.org/bao#BAO_0000035>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000431> (percent control normalization)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000431> "The (raw) measurement is normalized as a percentage of the positive control. This is typically done by plate.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000431> "percent control normalization")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000431> <http://www.bioassayontology.org/bao#BAO_0002750>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000450> (fluorescence microscopy)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000450> "Fluorescence microscopy is used to image the distribution of molecules based on the properties of fluorescence emission.  Excitation of fluorescent molecules with a specific wavelength results in the production of an image by the secondary fluorescence emission at longer wavelengths.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000450> "fluorescence microscopy")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000450> <http://www.bioassayontology.org/bao#BAO_0000451>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000451> (optical microscopy)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000451> "Optical or light microscopy involves passing visible light transmitted through or reflected from the sample through a single or multiple lenses to allow a magnified view of the sample")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000451> "optical microscopy")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000451> <http://www.bioassayontology.org/bao#BAO_0002526>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000452> (imaging method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000452> "The field of using microscopes to see objects that cannot be seen with the unaided eye.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000452> "imaging method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000452> <http://www.bioassayontology.org/bao#BAO_0000035>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000466> (ex situ immunoassay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000466> "Ex situ refers to out of place or position, with respect to the antigen that is being tested in the immunoassay. Usually the antigen is present in a tissue or cell lysate, or as a purified protein in the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000466> "ex situ immunoassay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000466> <http://www.bioassayontology.org/bao#BAO_0000129>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000550> (DNA construct)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000550> "A brief description of the recombinant DNA created by the insertion of a gene or siRNA encoding DNA of interest into a vector. It includes information on the type of vector, the type of promoter, the selectable markers, etc., which are all considered when sub-cloning a gene of interest. The construct is transfected into cells by various methods.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000550> "DNA construct")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000550> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000550> <http://www.bioassayontology.org/bao#BAO_0003111>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000550> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002926> <http://www.bioassayontology.org/bao#BAO_0003048>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000550> DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0002813> xsd:int))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000551> (organism)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000551> "The organism related to the target / meta-target of the bioassay. It includes both bacterium and eukaryote.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000551> "organism")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000551> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000582> (gene)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000582> "A genomic sequence, which is the unit of heredity of a living organism. It consists of regulatory regions and transcribed regions.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000582> "gene")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000582> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000582> <http://www.bioassayontology.org/bao#BAO_0003111>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000582> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000398> <http://www.bioassayontology.org/bao#BAO_0000282>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000582> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090004> <http://www.bioassayontology.org/bao#BAO_0003019>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000582> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090004> <http://www.bioassayontology.org/bao#BAO_0003020>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000588> (50 percent cytotoxicity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000588> "The perturbagen mediated 50% of cells to die in an assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000588> "50 percent cytotoxicity")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0000588> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000006> DataHasValue(<http://www.bioassayontology.org/bao#BAO_0000195> "50.0"^^xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000588> <http://www.bioassayontology.org/bao#BAO_0000006>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000657> (radiometry method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0000657> "Detection technology using radioactive tracers, e.g. filter assay, SPA, etc")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000657> "radiometry method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000657> <http://www.bioassayontology.org/bao#BAO_0000035>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000776> (Adenosine triphosphate)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000776> "Adenosine triphosphate")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000776> <http://www.bioassayontology.org/bao#BAO_0002010>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000776> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0002001> <http://www.bioassayontology.org/bao#BAO_0002030> <http://www.bioassayontology.org/bao#BAO_0003060> <http://www.bioassayontology.org/bao#BAO_0003063> <http://www.bioassayontology.org/bao#BAO_0003065>)))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0001103> (percent activity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0001103> "Percent activity is the response relative to an unperturbed state; in case of inhibition the interpretation is that of remaining activity, i.e. percent inhibition := 100 - percent activity.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0001103> "percent activity")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0001103> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000082> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000084>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0001105> <http://www.bioassayontology.org/bao#BAO_0000431>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000084>) ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0001105> <http://www.bioassayontology.org/bao#BAO_0000431>) DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0000195> xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0001103> <http://www.bioassayontology.org/bao#BAO_0000082>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0001106> (50 percent growth inhibition)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0001106> "50 percent growth inhibition")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0001106> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000096> DataHasValue(<http://www.bioassayontology.org/bao#BAO_0000195> "50.0"^^xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0001106> <http://www.bioassayontology.org/bao#BAO_0000096>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0001108> (100 percent growth inhibition)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0001108> "100 percent growth inhibition")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0001108> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000096> DataHasValue(<http://www.bioassayontology.org/bao#BAO_0000195> "100.0"^^xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0001108> <http://www.bioassayontology.org/bao#BAO_0000096>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002001> (measured entity)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002001> "measured entity")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002001> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002006> (percent apoptotic cells)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002006> "The percentage of cells in an assay that show the hallmarks of 'programmed cell death' or apoptosis, namely, membrane asymmetry, caspase activation, nuclear fragmentation, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002006> "percent apoptotic cells")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0002006> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000106> <http://www.bioassayontology.org/bao#BAO_0003050>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002006> <http://www.bioassayontology.org/bao#BAO_0000006>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002010> (nucleotide)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002010> "nucleotide")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002010> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002010> <http://www.bioassayontology.org/bao#BAO_0003111>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002014> (preparation method)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002014> "preparation method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002014> <http://www.bioassayontology.org/bao#BAO_0002429>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002015> (carbohydrate)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002015> "carbohydrate")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002015> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002015> <http://www.bioassayontology.org/bao#BAO_0003111>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002030> (coupled substrate)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002030> "The role played by a molecular entity as being the substrate for a coupled enzyme (see definition of coupled enzyme). For e.g., luciferin, which is generated by cytochrome P450 (from modified luciferin) in a coupled enzyme reaction is the coupled substrate for luciferase.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002030> "coupled substrate")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002030> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002043> (apoptosis assay)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002043> "apoptosis assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002043> <http://www.bioassayontology.org/bao#BAO_0002993>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002043> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000196> <http://www.bioassayontology.org/bao#BAO_0000091>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002043> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000208> <http://www.bioassayontology.org/bao#BAO_0002006>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002043> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000212> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0000073> <http://www.bioassayontology.org/bao#BAO_0000159> <http://www.bioassayontology.org/bao#BAO_0000165> <http://www.bioassayontology.org/bao#BAO_0000167> <http://www.bioassayontology.org/bao#BAO_0000423>)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002043> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002009> <http://purl.obolibrary.org/obo/GO_0006915>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002051> (DNA vector)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002051> "The plasmid, phagemid or viral genome that is used to recombinantly clone the DNA molecule of interest to be introduced into a host cell (bacterial, eukaryotic), where it can independently replicate.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002051> "DNA vector")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002051> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002051> <http://www.bioassayontology.org/bao#BAO_0003111>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002051> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002926> <http://purl.obolibrary.org/obo/CLO_0000001>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002051> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002926> <http://www.bioassayontology.org/bao#BAO_0003048>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002051> DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0002813> xsd:int))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002079> (ATP quantitation using luciferase)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002079> "ATP quantitation using luciferase")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0002079> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0002202> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000207> <http://www.bioassayontology.org/bao#BAO_0000045>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002000> <http://www.bioassayontology.org/bao#BAO_0000776>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090012> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000141> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002739> <http://www.bioassayontology.org/bao#BAO_0000776>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002739> <http://www.bioassayontology.org/bao#BAO_0003108>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003105> <http://purl.obolibrary.org/obo/GO_0003824>)))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002079> <http://www.bioassayontology.org/bao#BAO_0000164>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002189> (toxicity assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002189> "An assay that quantifies the degree to which a substance is toxic to living cells. These assays measure cellular health indicators like membrane integrity (e.g., lactate dehydrogenase release), metabolic activity (e.g., MTT reduction), or cell count to determine the concentration of the substance that induces cell death.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002189> "toxicity assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002189> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002202> (assay design method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002202> "The assay design method describes how a biological or physical process screened / investigated in the model system is translated into a detectable signal. This relates to the technology / technologies used to make the assay system work, i.e. enable that the screened process can be detected.  It typically involves some manipulation of the (biological) model system to detect the process of interest.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002202> "assay design method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002202> <http://www.bioassayontology.org/bao#BAO_0003028>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002202> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000207> <http://www.bioassayontology.org/bao#BAO_0000035>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002422> (immunoblot)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002422> "immunoblot")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002422> <http://www.bioassayontology.org/bao#BAO_0000466>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002424> (western blot)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002424> "The western blot (alternatively, protein immunoblot) is an analytical technique used to detect specific proteins in a given sample of tissue homogenate or extract. It uses gel electrophoresis to separate native or denatured proteins by the length of the polypeptide (denaturing conditions) or by the 3-D structure of the protein (native/ non-denaturing conditions). The proteins are then transferred to a membrane (typically nitrocellulose or PVDF), where they are probed (detected) using antibodies specific to the target protein.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002424> "western blot")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002424> <http://www.bioassayontology.org/bao#BAO_0002422>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002429> (assay supporting method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002429> "Assay supporting methods describe the methods to prepare, generate or post-process the assay system or assay screening process.  Such methods include the sample preparation, labeling, data processing, etc., which are required to performing the assay, but do not constitute the actual assay (design method).")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002429> "assay supporting method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002429> <http://www.bioassayontology.org/bao#BAO_0003028>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002452> (labeling method)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002452> "labeling method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002452> <http://www.bioassayontology.org/bao#BAO_0002429>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002453> (colorimetric labeling method)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002453> "colorimetric labeling method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002453> <http://www.bioassayontology.org/bao#BAO_0002452>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002455> (colorimetric cell staining method)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002455> "colorimetric cell staining method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002455> <http://www.bioassayontology.org/bao#BAO_0002453>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002457> (MTT reduction assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002457> "The MTT assay is a colorimetric assay that relies on the enzymatic reduction of
+a yellow tetrazolium salt, 3-(4, 5-dimethylthiazol-2-yl)-2, 5-diphenyltetrazolium bromide (MTT), which forms a purple formazan crystal in metabolically active cells.
+The formazan can then be solubilized producing a concentration dependent colorimetric signal at 570 nm proportional to the cell number and activity.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002457> "MTT reduction assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002457> <http://www.bioassayontology.org/bao#BAO_0002455>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002526> (microscopy)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002526> "microscopy")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002526> <http://www.bioassayontology.org/bao#BAO_0000452>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002554> (protein complex)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002554> "Two or more proteins interact to form a stable complex. Each of the members of this complex has a distinct role in mediating the overall function of the complex, which can be as a chaperone (DnaK, DnaJ and grpE), an enzyme (mitochondrial respiratory complexes), a signaling complex (G-proteins), etc. It can be viewed as a quaternary structure of the proteins.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002554> "protein complex")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002554> <http://www.bioassayontology.org/bao#BAO_0003111>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002554> ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090004> <http://www.bioassayontology.org/bao#BAO_0002555>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002555> (protein subunit)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002555> "The individual protein molecule of a protein complex. In the complex, it associates with other protein subunits which are either the same or different, e.g., hemoglobin, microtubule, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002555> "protein subunit")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002555> <http://www.bioassayontology.org/bao#BAO_0003111>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002656> (reporter gene)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002656> "A gene that performs the role of encoding a reporter protein, which can easily be detected in an assay, e.g., luciferase gene that encodes the luciferase protein. DNA constructs that contain reporter genes are excellent tools to understand regulation of gene expression.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002656> "reporter gene")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002656> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002661> (luciferase reporter gene assay)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002661> "luciferase reporter gene assay")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0002661> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0003006> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000212> <http://www.bioassayontology.org/bao#BAO_0000152>) ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002009> <http://purl.obolibrary.org/obo/GO_0006355>)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002661> <http://www.bioassayontology.org/bao#BAO_0003006>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002667> (90 percent inhibition)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002667> "90% reduction of a predefined stimulus. Unit of Measure is always % when normalized to the dynamic range of the assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002667> "90 percent inhibition")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0002667> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000201> DataHasValue(<http://www.bioassayontology.org/bao#BAO_0000195> "90.0"^^xsd:float)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002667> <http://www.bioassayontology.org/bao#BAO_0000201>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002750> (normalization based on control)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002750> "Raw sample measurements are normalized relative to positive and negative control samples with known activity and inactivity. Endpoints are usually expressed as percentage, which include percent activity, percent inhibition, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002750> "normalization based on control")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002750> <http://www.bioassayontology.org/bao#BAO_0000075>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002753> (assay method component)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002753> "assay method component")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002754> (assay data processing method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002754> "Methods to process the measurement into the result type / endpoint reported as the final outcome of the assay; or other characteristics of the assay, which as data characterizing quality of an assay. Includes endpoint normalization and assay quality assessment.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002754> "assay data processing method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002754> <http://www.bioassayontology.org/bao#BAO_0002429>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002805> (cell proliferation assay)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002805> "cell proliferation assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002805> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002927> (disease)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002927> "disease")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002927> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002929> (role)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002929> "role")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002932> (screened entity role)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002932> "screened entity role")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002932> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002933> (experimental specification)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002933> "experimental specification")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002933> <http://www.bioassayontology.org/bao#BAO_0003112>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002989> (binding assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002989> "It is performed to quantify the interactions between two molecules, e.g. small molecule-protein, protein-protein, protein-DNA, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002989> "binding assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002989> <http://www.bioassayontology.org/bao#BAO_0000015>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002989> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000205> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0000217> <http://www.bioassayontology.org/bao#BAO_0000219>)))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002989> ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000205> ObjectUnionOf(<http://www.bioassayontology.org/bao#BAO_0000217> <http://www.bioassayontology.org/bao#BAO_0000219>)))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002993> (cytotoxicity assay)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002993> "cytotoxicity assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002993> <http://www.bioassayontology.org/bao#BAO_0002189>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002993> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000205> <http://www.bioassayontology.org/bao#BAO_0000219>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002993> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002009> <http://purl.obolibrary.org/obo/GO_0008219>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002994> (enzyme activity assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0002994> "It is used to measure the effect of a perturbagen on the enzyme activity, which can be measured either directly or coupled to a secondary signal. ")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002994> "enzyme activity assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002994> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003006> (reporter gene assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003006> "Reporter gene assay measures the gene expression from a reporter gene. The reporter gene is inserted under the control of a foreign promoter or an artificial regulatory element of interest. Reporters include luciferase, beta galactosidase, beta lactamase, chloramphenicol acetyl transferase, or a fluorescent protein.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003006> "reporter gene assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003006> <http://www.bioassayontology.org/bao#BAO_0010044>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003006> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002000> ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000175> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0003061>))))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003006> ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000205> <http://www.bioassayontology.org/bao#BAO_0000219>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003009> (cell viability assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003009> "This assay type measures the cellular state of living or dying by measuring an indicator of life or death. Cell life indicators include ATP content, cell number, dehydrogenase activity, DNA content, esterase activity, mitochondrial membrane potential, membrane integrity, and protease activity. Cell death indicators include caspase activity, chromatin condensation, and phospholipid redistribution.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003009> "cell viability assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003009> <http://www.bioassayontology.org/bao#BAO_0000015>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003009> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000205> <http://www.bioassayontology.org/bao#BAO_0000219>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003009> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000208> <http://www.bioassayontology.org/bao#BAO_0000202>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003009> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000212> <http://www.bioassayontology.org/bao#BAO_0000127>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003009> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002009> <http://purl.obolibrary.org/obo/GO_0008219>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003016> (binding site)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003016> "binding site")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003016> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003017> (transcription factor binding site)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003017> "transcription factor binding site")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003017> <http://www.bioassayontology.org/bao#BAO_0003016>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003017> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002767> <http://www.bioassayontology.org/bao#BAO_0000282>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003018> (DNA region)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003018> "The categorization of different functional or non-functional elements in DNA.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003018> "DNA region")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003018> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003019> (regulatory region)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003019> "The DNA region that is involved in initiating and modulating transcription.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003019> "regulatory region")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003019> <http://www.bioassayontology.org/bao#BAO_0003018>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003019> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000398> <http://www.bioassayontology.org/bao#BAO_0000282>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003019> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000589> <http://www.bioassayontology.org/bao#BAO_0003020>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003019> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003104> <http://www.bioassayontology.org/bao#BAO_0003017>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003019> ObjectAllValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090004> <http://www.bioassayontology.org/bao#BAO_0003017>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003020> (transcribed region)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003020> "The region of a gene that codes for RNA.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003020> "transcribed region")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003020> <http://www.bioassayontology.org/bao#BAO_0003018>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003021> (artificial regulatory region)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003021> "A synthetic DNA element that is known to be regulated by a transcription factor/s, which is cloned upstream of a gene of interest.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003021> "artificial regulatory region")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003021> <http://www.bioassayontology.org/bao#BAO_0003019>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003022> (foreign promoter region)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003022> "The regulatory DNA from a non-native gene, e.g., the regulatory region from the actin gene being cloned upstream of the myosin gene in a DNA construct.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003022> "foreign promoter region")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003022> <http://www.bioassayontology.org/bao#BAO_0003019>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003024> (gene expression detection method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003024> "The technologies used to quantify the expression level of the entire gene pool in a cell or a subpopulation (e.g. tissue-specific gene expression, kinases pool, etc.) using one of the three methods, namely:
+microarray, bead based method or RNASeq.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003024> "gene expression detection method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003024> <http://www.bioassayontology.org/bao#BAO_0002202>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003028> (assay method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003028> "The methods required to perform typical screening assay. These include the assay design methods (to generate a detectable signal) and assay supporting methods. Assay methods include laboratory methods. Computational methods are not currently categorized as assay methods, although some may also be used to process the assay measurement results.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003028> "assay method")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003028> <http://www.bioassayontology.org/bao#BAO_0002753>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003043> (molecular entity)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003043> "molecular entity")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003043> <http://www.bioassayontology.org/bao#BAO_0003116>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003047> (luciferase gene)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003047> "luciferase gene")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003047> <http://www.bioassayontology.org/bao#BAO_0000582>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003047> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002659> <http://www.bioassayontology.org/bao#BAO_0000141>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003047> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0002656>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003048> (permanent cell line)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003048> "A cell line that is immortalized.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003048> "permanent cell line")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003048> <http://purl.obolibrary.org/obo/CLO_0000001>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003048> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002848> <http://www.bioassayontology.org/bao#BAO_0002927>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003048> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0090006> <http://www.bioassayontology.org/bao#BAO_0000551>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003048> DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0002788> xsd:int))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003048> DataExactCardinality(1 <http://www.bioassayontology.org/bao#BAO_0002811> xsd:int))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003049> (Caspase-3)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003049> "Caspase-3")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003049> <http://www.bioassayontology.org/bao#BAO_0000222>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003050> (DEVD-NucView 488)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003050> "DEVD-NucView 488")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0003050> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000117> <http://www.bioassayontology.org/bao#BAO_0003049>))
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0003050> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002586> <http://purl.obolibrary.org/obo/GO_0006915>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003050> <http://www.bioassayontology.org/bao#BAO_0000325>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003051> (TO-PRO3)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003051> "TO-PRO3")
+EquivalentClasses(<http://www.bioassayontology.org/bao#BAO_0003051> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0002586> <http://purl.obolibrary.org/obo/GO_0008219>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003051> <http://www.bioassayontology.org/bao#BAO_0003043>)
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003051> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000135> <http://www.bioassayontology.org/bao#BAO_0000269>))
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003051> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0003102> <http://www.bioassayontology.org/bao#BAO_0003065>))
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003060> (potentiator)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003060> "The role of a molecular entity as a known activator of a target/pathway, added prior to screening the compounds for selective inhibitor indications (e.g., forskolin is a potentiator for Gi/o pathway of G-proteins).")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003060> "potentiator")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003060> <http://purl.obolibrary.org/obo/CHEBI_51086>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003061> (reporter protein)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003061> "The role of a protein to be easily detected in an assay by virtue of its innate properties (fluorescence) or catalyzing a reaction that result in easily measurable products, such as luminescence, colored product, etc. Examples include luciferase, GFP, beta-galactosidase, etc.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003061> "reporter protein")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003061> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003063> (substrate)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003063> "The role of a molecular entity to serve as the input for an enzymatic reaction that generates a product, e.g. ATP has the role of a substrate for ATPase, which hydrolyzes it to produce ADP and Pi.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003063> "substrate")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003063> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003064> (target)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003064> "The role of a molecular entity (protein or nucleic acid) that is the presumed subject of an assay and whose activity is being regulated by an entity with a perturbagen role in that assay.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003064> "target")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003064> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003065> (viability indicator)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0003065> "The role of a molecular entity of specifying the cell's status of being alive, e.g., ATP.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003065> "viability indicator")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003065> <http://purl.obolibrary.org/obo/CHEBI_24432>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003108> (beetle luciferin)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003108> "beetle luciferin")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003108> <http://www.bioassayontology.org/bao#BAO_0003043>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003111> (biological macromolecule)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003111> "biological macromolecule")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003111> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003112> (assay bioassay component)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003112> "assay bioassay component")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003113> (assay format component)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003113> "assay format component")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003114> (assay biology component)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003114> "assay biology component")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003115> (assay endpoint component)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003115> "assay result component")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003115> "assay endpoint component")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003116> (material entity)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003116> "material entity")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003116> <http://www.bioassayontology.org/bao#BAO_0002753>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003117> (function)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003117> "function")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003117> <http://www.bioassayontology.org/bao#BAO_0003114>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003120> (assay screened entity component)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003120> "assay screened entity component")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0010044> (targeted transcriptional assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0010044> "Assays that quantify the expression of a predetermined RNA transcript / set of transcripts")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0010044> "targeted transcriptional assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0010044> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0010073> (assay screening throughput)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0010073> "This descripts the relative maximum throughput of an assay in regards to its screening potential.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0010073> "assay screening throughput")
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0010074> (high throughput screening)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0010074> "high throughput screening")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0010074> <http://www.bioassayontology.org/bao#BAO_0010073>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0010258> (concentration response assay)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0010258> "concentration response assay")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0010258> <http://www.bioassayontology.org/bao#BAO_0000409>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0080004> (phenotypic mode of action)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0080004> "phenotypic mode of action")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0080004> <http://www.bioassayontology.org/bao#BAO_0000074>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0190000> (concentration unit)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.bioassayontology.org/bao#BAO_0190000> "It describes the most common unit used in calculating volumetric stoichiometry: molarity. Units include: molar, millimolar, micromolar, nanomolar.")
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0190000> "concentration unit")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0190000> <http://www.bioassayontology.org/bao#BAO_0000077>)
+
+
+DisjointClasses(<http://www.bioassayontology.org/bao#BAO_0000011> <http://www.bioassayontology.org/bao#BAO_0000171> <http://www.bioassayontology.org/bao#BAO_0000175> <http://www.bioassayontology.org/bao#BAO_0000325> <http://www.bioassayontology.org/bao#BAO_0000550> <http://www.bioassayontology.org/bao#BAO_0000582> <http://www.bioassayontology.org/bao#BAO_0002010> <http://www.bioassayontology.org/bao#BAO_0002015> <http://www.bioassayontology.org/bao#BAO_0002051> <http://www.bioassayontology.org/bao#BAO_0002554> <http://www.bioassayontology.org/bao#BAO_0002555>)
+DisjointClasses(<http://www.bioassayontology.org/bao#BAO_0000045> <http://www.bioassayontology.org/bao#BAO_0000046> <http://www.bioassayontology.org/bao#BAO_0000049> <http://www.bioassayontology.org/bao#BAO_0000427> <http://www.bioassayontology.org/bao#BAO_0000452> <http://www.bioassayontology.org/bao#BAO_0000657>)
+DisjointClasses(<http://www.bioassayontology.org/bao#BAO_0000073> <http://www.bioassayontology.org/bao#BAO_0000159> <http://www.bioassayontology.org/bao#BAO_0000165> <http://www.bioassayontology.org/bao#BAO_0000423>)
+DisjointClasses(<http://www.bioassayontology.org/bao#BAO_0000100> <http://www.bioassayontology.org/bao#BAO_0000217> <http://www.bioassayontology.org/bao#BAO_0000218> <http://www.bioassayontology.org/bao#BAO_0000219> <http://www.bioassayontology.org/bao#BAO_0000221> <http://www.bioassayontology.org/bao#BAO_0000366>)
 )

@@ -48,5 +48,65 @@ AnnotationAssertion(rdfs:label dcterms:title "title")
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PASO_0000000> "root node"@en)
 
+# Class: <http://www.bioassayontology.org/bao#BAO_0000015> (bioassay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000015> <http://purl.obolibrary.org/obo/OBI_0000070>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000129> (immunoassay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000129> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0000134> (ELISA)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000134> <http://www.bioassayontology.org/bao#BAO_0000129>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002043> (apoptosis assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002043> <http://www.bioassayontology.org/bao#BAO_0002993>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002424> (western blot)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002424> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002457> (MTT reduction assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002457> <http://www.bioassayontology.org/bao#BAO_0003009>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002661> (luciferase reporter gene assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002661> <http://www.bioassayontology.org/bao#BAO_0003006>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002805> (cell proliferation assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002805> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002989> (binding assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002989> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002993> (cytotoxicity assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002993> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002994> (enzyme activity assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002994> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003006> (reporter gene assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003006> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0003009> (cell viability assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003009> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0010074> (high throughput screening)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0010074> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0010258> (concentration response assay)
+
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0010258> <http://www.bioassayontology.org/bao#BAO_0000015>)
+
 
 )
