@@ -1,0 +1,17 @@
+term,term ID,parent,parent ID
+LABEL,ID,,SC %
+bioassay,BAO:0000015,assay,OBI:0000070
+binding assay,BAO:0002989,bioassay,BAO:0000015
+enzyme activity assay,BAO:0002994,bioassay,BAO:0000015
+reporter gene assay,BAO:0003006,bioassay,BAO:0000015
+immunoassay,BAO:0000129,bioassay,BAO:0000015
+cell viability assay,BAO:0003009,bioassay,BAO:0000015
+cytotoxicity assay,BAO:0002993,bioassay,BAO:0000015
+cell proliferation assay,BAO:0002805,bioassay,BAO:0000015
+concentration response assay,BAO:0010258,bioassay,BAO:0000015
+high throughput screening,BAO:0010074,bioassay,BAO:0000015
+western blot,BAO:0002424,bioassay,BAO:0000015
+luciferase reporter gene assay,BAO:0002661,reporter gene assay,BAO:0003006
+ELISA,BAO:0000134,immunoassay,BAO:0000129
+MTT reduction assay,BAO:0002457,cell viability assay,BAO:0003009
+apoptosis assay,BAO:0002043,cytotoxicity assay,BAO:0002993
