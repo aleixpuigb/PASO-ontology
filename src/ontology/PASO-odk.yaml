@@ -26,3 +26,9 @@ import_group:
 robot_java_args: '-Xmx8G'
 documentation:
   documentation_system: mkdocs
+components:
+  products:
+    - filename: subclasses.owl
+      use_template: True
+      templates:
+        - subclasses.csv

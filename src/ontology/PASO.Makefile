@@ -39,3 +39,18 @@ $(IMPORTDIR)/bao_import.owl: $(MIRRORDIR)/bao.owl $(IMPORTDIR)/bao_terms.txt $(I
 		               --subset-decls true --synonym-decls true \
 		 repair --merge-axiom-annotations true \
 		 $(ANNOTATE_CONVERT_FILE)
+
+## --- PASO custom: subclasses component override ---
+## Overrides the stock ODK `$(COMPONENTSDIR)/subclasses.owl` rule for the same
+## BAO-namespace reason as the import above (1): the subclasses.csv ROBOT template
+## references BAO terms by `BAO:` CURIE, but BAO's non-standard namespace
+## (http://www.bioassayontology.org/bao#BAO_) is not in ROBOT's default prefix map,
+## so the stock `robot template` fails with "UNKNOWN ENTITY ERROR could not interpret
+## 'BAO:0000015'". We add the same explicit `--add-prefix` so the CURIEs resolve to
+## BAO's real IRIs -- the ones the imported BAO terms carry -- and the SubClassOf
+## axioms line up with the import instead of dangling.
+$(COMPONENTSDIR)/subclasses.owl: $(TEMPLATEDIR)/subclasses.csv $(TMPDIR)/stamp-component-subclasses.owl
+	$(ROBOT) --add-prefix "BAO: http://www.bioassayontology.org/bao#BAO_" \
+		 template --template $(TEMPLATEDIR)/subclasses.csv \
+		 $(ANNOTATE_CONVERT_FILE)
+.PRECIOUS: $(COMPONENTSDIR)/subclasses.owl

@@ -6,5 +6,6 @@
     <uri name="http://purl.obolibrary.org/obo/PASO/imports/obi_import.owl" uri="imports/obi_import.owl" />
     <uri name="http://purl.obolibrary.org/obo/PASO/imports/bao_import.owl" uri="imports/bao_import.owl" />
     <uri name="http://purl.obolibrary.org/obo/PASO/imports/efo_import.owl" uri="imports/efo_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/PASO/components/subclasses.owl" uri="components/subclasses.owl" />
   </group>
 </catalog>
