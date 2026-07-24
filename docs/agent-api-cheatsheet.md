@@ -106,9 +106,11 @@ curl -s 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210
 Full text is only available for **open-access** articles (those with a PMCID and `isOpenAccess: "Y"`). It comes back as JATS **XML**, not markdown — read the text out of it.
 
 ```bash
-# JATS XML full text (PMCID includes the "PMC" prefix)
-curl -s 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5334499/fullTextXML' -o fulltext.xml
+# JATS XML full text (PMCID includes the "PMC" prefix) — read it straight from stdout
+curl -s 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5334499/fullTextXML'
 ```
+
+> **Do not `-o` this (or any lookup) to a file.** The curl calls here are read-only lookups: let the response come back on **stdout** and read it from the tool output. Writing to the working tree drops an untracked file that nothing cleans up (and can leak into `git status`/a commit). If you ever truly need a scratch file, keep it out of the repo — never write it under the checkout.
 
 There is **no** endpoint that returns markdown or renders a PDF (that was MCP-side conversion). Fallbacks, in order:
 1. `fullTextXML` above, if open access — strip tags / read the `<abstract>`, `<sec>` bodies.
