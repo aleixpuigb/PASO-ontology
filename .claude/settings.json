@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s https://www.ebi.ac.uk/ols4/api/*)",
+      "Bash(curl -s 'https://www.ebi.ac.uk/ols4/api/*)",
+      "Bash(curl -s https://www.ebi.ac.uk/europepmc/webservices/rest/*)",
+      "Bash(curl -s 'https://www.ebi.ac.uk/europepmc/webservices/rest/*)",
+      "Bash(jq:*)",
+      "Bash(python3 -c:*)",
+      "Bash(sh run-agent.sh make normalize_src)",
+      "Bash(sh run-agent.sh make test:*)",
+      "Bash(sh run-agent.sh make no-mirror-refresh-:*)",
+      "Bash(sh run-agent.sh robot --catalog catalog-v001.xml convert:*)",
+      "Bash(sh run-agent.sh robot --catalog catalog-v001.xml reason:*)",
+      "Bash(sh run-agent.sh robot --catalog catalog-v001.xml query:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git status:*)",
+      "Bash(gh issue view:*)",
+      "Bash(gh pr view:*)",
+      "Bash(gh pr diff:*)",
+      "Bash(gh repo view:*)"
+    ]
+  }
+}
