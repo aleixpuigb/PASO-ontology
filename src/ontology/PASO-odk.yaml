@@ -16,6 +16,7 @@ import_group:
   products:
     - id: ro
     - id: cob
+    - id: obi
     - id: bao
       mirror_from: http://www.bioassayontology.org/bao/bao_complete.owl
       is_large: TRUE

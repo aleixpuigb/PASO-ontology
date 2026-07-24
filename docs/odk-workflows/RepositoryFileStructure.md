@@ -18,6 +18,7 @@ These are the current imports in PASO
 | ------ | --- | ---- |
 | ro | http://purl.obolibrary.org/obo/ro.owl | slme |
 | cob | http://purl.obolibrary.org/obo/cob.owl | slme |
+| obi | http://purl.obolibrary.org/obo/obi.owl | slme |
 | bao | http://www.bioassayontology.org/bao/bao_complete.owl | slme |
 | efo | http://www.ebi.ac.uk/efo/efo.owl | slme |
 ## Components
