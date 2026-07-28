@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                9db071dd02ecc30d668d3646544528c161a6a0da6ff8d9d1e8ec73050c7d6dad
+CONFIG_HASH=                a1d311dc43918121962cd573d4d47cb012090dc9b2b0d1c971a3c9f9e6faafbb
 
 
 # ----------------------------------------
@@ -26,7 +26,8 @@ EDIT_FORMAT=                owl
 SRC =                       $(ONT)-edit.$(EDIT_FORMAT)
 MAKE_FAST=                  $(MAKE) IMP=false PAT=false COMP=false MIR=false
 CATALOG=                    catalog-v001.xml
-ROBOT=                      robot --catalog $(CATALOG)
+CONTEXT_FILE =              config/context.json
+ROBOT=                      robot --catalog $(CATALOG) --add-prefixes $(CONTEXT_FILE)
 REASONER=                   ELK
 OWLTOOLS =                  owltools --use-catalog
 RELEASEDIR=                 ../..
