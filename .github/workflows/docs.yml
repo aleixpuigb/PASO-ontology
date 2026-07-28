@@ -1,13 +1,19 @@
 # Basic ODK workflow
 name: Docs
 
-# Controls when the action will run. 
+# Controls when the action will run.
+#
+# The automatic `push: branches: [main]` trigger is intentionally disabled: PASO does not
+# publish a gh-pages documentation site. The deploy step force-pushes to `gh-pages` with
+# secrets.GITHUB_TOKEN, which is read-only by default, so every run failed with
+# "Permission to <repo>.git denied to github-actions[bot]" (HTTP 403).
+#
+# To re-enable docs publishing: restore the `push:` trigger below AND grant write access,
+# either via `permissions: contents: write` on the job or Settings -> Actions -> General ->
+# Workflow permissions -> Read and write.
 on:
-  # Allows you to run this workflow manually from the Actions tab
+  # Manual-only: run from the Actions tab if you ever want to publish docs.
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 # A workflow run is made up of one or more jobs that can run sequentially or in parallel
 jobs:
