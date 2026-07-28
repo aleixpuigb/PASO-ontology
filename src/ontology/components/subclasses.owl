@@ -20,25 +20,21 @@ Ontology(<http://purl.obolibrary.org/obo/PASO/components/subclasses.owl>
 <http://purl.obolibrary.org/obo/PASO/releases/2026-07-28/components/subclasses.owl>
 Annotation(owl:versionInfo "2026-07-28")
 
+Declaration(Class(obo:BFO_0000023))
 Declaration(Class(obo:OBI_0000070))
 Declaration(Class(obo:PASO_0000001))
 Declaration(Class(obo:PASO_0000002))
 Declaration(Class(obo:PASO_0000003))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000015>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000129>))
-Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000134>))
-Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002043>))
-Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002424>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002457>))
-Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002661>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002805>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002929>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002989>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002993>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002994>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003006>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0003009>))
-Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0010074>))
-Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0010258>))
 
 
 ############################
@@ -55,35 +51,20 @@ SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000015> obo:OBI_0000070)
 AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000129> "immunoassay")
 SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000129> obo:PASO_0000001)
 
-# Class: <http://www.bioassayontology.org/bao#BAO_0000134> (ELISA)
-
-AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0000134> "ELISA")
-SubClassOf(<http://www.bioassayontology.org/bao#BAO_0000134> <http://www.bioassayontology.org/bao#BAO_0000129>)
-
-# Class: <http://www.bioassayontology.org/bao#BAO_0002043> (apoptosis assay)
-
-AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002043> "apoptosis assay")
-SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002043> <http://www.bioassayontology.org/bao#BAO_0002993>)
-
-# Class: <http://www.bioassayontology.org/bao#BAO_0002424> (western blot)
-
-AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002424> "western blot")
-SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002424> obo:PASO_0000001)
-
 # Class: <http://www.bioassayontology.org/bao#BAO_0002457> (MTT reduction assay)
 
 AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002457> "MTT reduction assay")
 SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002457> <http://www.bioassayontology.org/bao#BAO_0003009>)
 
-# Class: <http://www.bioassayontology.org/bao#BAO_0002661> (luciferase reporter gene assay)
-
-AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002661> "luciferase reporter gene assay")
-SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002661> <http://www.bioassayontology.org/bao#BAO_0003006>)
-
 # Class: <http://www.bioassayontology.org/bao#BAO_0002805> (cell proliferation assay)
 
 AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002805> "cell proliferation assay")
 SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002805> obo:PASO_0000002)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002929> (role)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002929> "role")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002929> obo:BFO_0000023)
 
 # Class: <http://www.bioassayontology.org/bao#BAO_0002989> (binding assay)
 
@@ -110,16 +91,6 @@ SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003006> obo:PASO_0000003)
 
 AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0003009> "cell viability assay")
 SubClassOf(<http://www.bioassayontology.org/bao#BAO_0003009> obo:PASO_0000002)
-
-# Class: <http://www.bioassayontology.org/bao#BAO_0010074> (high throughput screening)
-
-AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0010074> "high throughput screening")
-SubClassOf(<http://www.bioassayontology.org/bao#BAO_0010074> <http://www.bioassayontology.org/bao#BAO_0000015>)
-
-# Class: <http://www.bioassayontology.org/bao#BAO_0010258> (concentration response assay)
-
-AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0010258> "concentration response assay")
-SubClassOf(<http://www.bioassayontology.org/bao#BAO_0010258> <http://www.bioassayontology.org/bao#BAO_0000015>)
 
 
 )
