@@ -20,6 +20,7 @@ Ontology(<http://purl.obolibrary.org/obo/PASO/components/subclasses.owl>
 <http://purl.obolibrary.org/obo/PASO/releases/2026-07-28/components/subclasses.owl>
 Annotation(owl:versionInfo "2026-07-28")
 
+Declaration(Class(obo:BFO_0000023))
 Declaration(Class(obo:OBI_0000070))
 Declaration(Class(obo:PASO_0000001))
 Declaration(Class(obo:PASO_0000002))
@@ -28,6 +29,7 @@ Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000015>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000129>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002457>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002805>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002929>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002989>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002993>))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0002994>))
@@ -58,6 +60,11 @@ SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002457> <http://www.bioassa
 
 AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002805> "cell proliferation assay")
 SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002805> obo:PASO_0000002)
+
+# Class: <http://www.bioassayontology.org/bao#BAO_0002929> (role)
+
+AnnotationAssertion(rdfs:label <http://www.bioassayontology.org/bao#BAO_0002929> "role")
+SubClassOf(<http://www.bioassayontology.org/bao#BAO_0002929> obo:BFO_0000023)
 
 # Class: <http://www.bioassayontology.org/bao#BAO_0002989> (binding assay)
 

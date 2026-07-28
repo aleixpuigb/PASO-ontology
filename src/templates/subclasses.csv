@@ -1,6 +1,7 @@
 term,term ID,parent,parent ID,parent 2,parent 2 ID
 LABEL,ID,,SC %,,SC %
 bioassay,BAO:0000015,assay,OBI:0000070,,
+role,BAO:0002929,role,BFO:0000023,,
 binding assay,BAO:0002989,biochemical assay,PASO:0000001,,
 enzyme activity assay,BAO:0002994,biochemical assay,PASO:0000001,,
 reporter gene assay,BAO:0003006,cell-based assay,PASO:0000002,functional assay,PASO:0000003
