@@ -32,3 +32,4 @@ components:
       use_template: True
       templates:
         - subclasses.csv
+use_context: TRUE

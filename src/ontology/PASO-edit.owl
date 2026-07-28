@@ -1,4 +1,5 @@
 Prefix(:=<http://purl.obolibrary.org/obo/PASO.owl#>)
+Prefix(BAO:=<http://www.bioassayontology.org/bao#BAO_>)
 Prefix(dce:=<http://purl.org/dc/elements/1.1/>)
 Prefix(obo:=<http://purl.obolibrary.org/obo/>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
@@ -8,7 +9,6 @@ Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 Prefix(dcterms:=<http://purl.org/dc/terms/>)
 Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
-Prefix(BAO:=<http://www.bioassayontology.org/bao#BAO_>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/PASO.owl>
@@ -22,11 +22,11 @@ Annotation(dcterms:description "None")
 Annotation(dcterms:license <https://creativecommons.org/licenses/unspecified>)
 Annotation(dcterms:title "Pharmacology Assay and Screening Ontology")
 
-Declaration(Class(BAO:0000015))
 Declaration(Class(obo:PASO_0000000))
 Declaration(Class(obo:PASO_0000001))
 Declaration(Class(obo:PASO_0000002))
 Declaration(Class(obo:PASO_0000003))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000015>))
 Declaration(AnnotationProperty(obo:IAO_0000115))
 Declaration(AnnotationProperty(obo:IAO_0000116))
 Declaration(AnnotationProperty(obo:IAO_0000117))
@@ -77,7 +77,7 @@ AnnotationAssertion(Annotation(oboInOwl:hasDbXref "URL:https://www.ncbi.nlm.nih.
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:29877628") oboInOwl:hasExactSynonym obo:PASO_0000001 "in vitro biochemical assay")
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:29877628") oboInOwl:hasRelatedSynonym obo:PASO_0000001 "biochemical screen")
 AnnotationAssertion(rdfs:label obo:PASO_0000001 "biochemical assay"@en)
-SubClassOf(obo:PASO_0000001 BAO:0000015)
+SubClassOf(obo:PASO_0000001 <http://www.bioassayontology.org/bao#BAO_0000015>)
 DisjointClasses(obo:PASO_0000001 obo:PASO_0000002)
 
 # Class: obo:PASO_0000002 (cell-based assay)
@@ -90,7 +90,7 @@ AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:20623273") oboInOwl:hasE
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "URL:https://www.ncbi.nlm.nih.gov/books/NBK206715/") oboInOwl:hasExactSynonym obo:PASO_0000002 "in vitro cell-based assay")
 AnnotationAssertion(oboInOwl:hasRelatedSynonym obo:PASO_0000002 "whole-cell assay")
 AnnotationAssertion(rdfs:label obo:PASO_0000002 "cell-based assay"@en)
-SubClassOf(obo:PASO_0000002 BAO:0000015)
+SubClassOf(obo:PASO_0000002 <http://www.bioassayontology.org/bao#BAO_0000015>)
 
 # Class: obo:PASO_0000003 (functional assay)
 
@@ -99,11 +99,11 @@ AnnotationAssertion(obo:IAO_0000116 obo:PASO_0000003 "PASO's functional assay is
 AnnotationAssertion(obo:IAO_0000117 obo:PASO_0000003 "AI agent")
 AnnotationAssertion(obo:IAO_0000233 obo:PASO_0000003 "https://github.com/aleixpuigb/PASO-ontology/issues/1")
 AnnotationAssertion(dcterms:date obo:PASO_0000003 "2026-07-24"^^xsd:date)
-AnnotationAssertion(oboInOwl:hasRelatedSynonym obo:PASO_0000003 "functional response assay")
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "BAO:0013017") oboInOwl:hasNarrowSynonym obo:PASO_0000003 "phenotypic assay")
+AnnotationAssertion(oboInOwl:hasRelatedSynonym obo:PASO_0000003 "functional response assay")
 AnnotationAssertion(oboInOwl:hasRelatedSynonym obo:PASO_0000003 "response assay")
 AnnotationAssertion(rdfs:label obo:PASO_0000003 "functional assay"@en)
-SubClassOf(obo:PASO_0000003 BAO:0000015)
+SubClassOf(obo:PASO_0000003 <http://www.bioassayontology.org/bao#BAO_0000015>)
 
 
 )
