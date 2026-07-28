@@ -1,4 +1,5 @@
 Prefix(:=<http://purl.obolibrary.org/obo/PASO.owl#>)
+Prefix(dc:=<http://purl.org/dc/terms/>)
 Prefix(BAO:=<http://www.bioassayontology.org/bao#BAO_>)
 Prefix(dce:=<http://purl.org/dc/elements/1.1/>)
 Prefix(obo:=<http://purl.obolibrary.org/obo/>)
@@ -6,7 +7,13 @@ Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
 Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
 Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
 Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(PASO:=<http://purl.obolibrary.org/obo/PASO_>)
+Prefix(foaf:=<http://xmlns.com/foaf/0.1/>)
+Prefix(prov:=<http://www.w3.org/ns/prov#>)
+Prefix(rdfa:=<http://www.w3.org/ns/rdfa#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(skos:=<http://www.w3.org/2004/02/skos/core#>)
+Prefix(void:=<http://rdfs.org/ns/void#>)
 Prefix(dcterms:=<http://purl.org/dc/terms/>)
 Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
 
@@ -27,6 +34,9 @@ Declaration(Class(obo:PASO_0000001))
 Declaration(Class(obo:PASO_0000002))
 Declaration(Class(obo:PASO_0000003))
 Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000015>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000217>))
+Declaration(Class(<http://www.bioassayontology.org/bao#BAO_0000219>))
+Declaration(ObjectProperty(<http://www.bioassayontology.org/bao#BAO_0000205>))
 Declaration(AnnotationProperty(obo:IAO_0000115))
 Declaration(AnnotationProperty(obo:IAO_0000116))
 Declaration(AnnotationProperty(obo:IAO_0000117))
@@ -59,6 +69,7 @@ AnnotationAssertion(rdfs:label dcterms:title "title")
 
 
 
+
 ############################
 #   Classes
 ############################
@@ -70,6 +81,7 @@ AnnotationAssertion(rdfs:label obo:PASO_0000000 "root node"@en)
 # Class: obo:PASO_0000001 (biochemical assay)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:29877628") Annotation(oboInOwl:hasDbXref "URL:https://www.ncbi.nlm.nih.gov/books/NBK92019/") obo:IAO_0000115 obo:PASO_0000001 "A bioassay that measures the activity, interaction, or state of an isolated, purified or partially purified biological macromolecule (protein, enzyme, receptor preparation, or nucleic acid) in a defined in vitro system, without the use of intact living cells.")
+AnnotationAssertion(obo:IAO_0000116 obo:PASO_0000001 "Logical definition aligns this term with BAO's own assay-format axis: a bioassay (BAO:0000015) that 'has assay format' (BAO:0000205) some 'biochemical format' (BAO:0000217), rather than re-encoding that axis as an independent class hierarchy. Caveat: BAO asserts that binding assay (BAO:0002989) 'has assay format' some (biochemical format or cell-based format), i.e. BAO does not hold every binding assay to be biochemical. PASO's asserted placement of binding assay under this term in components/subclasses.owl is therefore a deliberate narrowing and should be revisited.")
 AnnotationAssertion(obo:IAO_0000117 obo:PASO_0000001 "AI agent")
 AnnotationAssertion(obo:IAO_0000233 obo:PASO_0000001 "https://github.com/aleixpuigb/PASO-ontology/issues/1")
 AnnotationAssertion(dcterms:date obo:PASO_0000001 "2026-07-24"^^xsd:date)
@@ -77,12 +89,13 @@ AnnotationAssertion(Annotation(oboInOwl:hasDbXref "URL:https://www.ncbi.nlm.nih.
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:29877628") oboInOwl:hasExactSynonym obo:PASO_0000001 "in vitro biochemical assay")
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:29877628") oboInOwl:hasRelatedSynonym obo:PASO_0000001 "biochemical screen")
 AnnotationAssertion(rdfs:label obo:PASO_0000001 "biochemical assay"@en)
-SubClassOf(obo:PASO_0000001 <http://www.bioassayontology.org/bao#BAO_0000015>)
+EquivalentClasses(obo:PASO_0000001 ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000015> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000205> <http://www.bioassayontology.org/bao#BAO_0000217>)))
 DisjointClasses(obo:PASO_0000001 obo:PASO_0000002)
 
 # Class: obo:PASO_0000002 (cell-based assay)
 
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:20623273") Annotation(oboInOwl:hasDbXref "URL:https://www.ncbi.nlm.nih.gov/books/NBK206715/") obo:IAO_0000115 obo:PASO_0000002 "A bioassay that uses intact, living cells (e.g. immortalized cell lines, primary cells, or stem-cell-derived cells) as the test system in which the effect of a perturbing agent is measured, as distinct from assays performed on isolated molecular targets (biochemical assay) or on whole multicellular/single-celled organisms (organism-based assay).")
+AnnotationAssertion(obo:IAO_0000116 obo:PASO_0000002 "Logical definition aligns this term with BAO's own assay-format axis: a bioassay (BAO:0000015) that 'has assay format' (BAO:0000205) some 'cell-based format' (BAO:0000219). ELK infers cell viability assay (BAO:0003009) and cytotoxicity assay (BAO:0002993) under this term directly from BAO's existential format axioms. Reporter gene assay (BAO:0003006) carries only a universal (allValuesFrom) format axiom, which is outside the EL profile and is ignored by ELK, so its placement remains asserted in components/subclasses.owl.")
 AnnotationAssertion(obo:IAO_0000117 obo:PASO_0000002 "AI agent")
 AnnotationAssertion(obo:IAO_0000233 obo:PASO_0000002 "https://github.com/aleixpuigb/PASO-ontology/issues/1")
 AnnotationAssertion(dcterms:date obo:PASO_0000002 "2026-07-24"^^xsd:date)
@@ -90,7 +103,7 @@ AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PMID:20623273") oboInOwl:hasE
 AnnotationAssertion(Annotation(oboInOwl:hasDbXref "URL:https://www.ncbi.nlm.nih.gov/books/NBK206715/") oboInOwl:hasExactSynonym obo:PASO_0000002 "in vitro cell-based assay")
 AnnotationAssertion(oboInOwl:hasRelatedSynonym obo:PASO_0000002 "whole-cell assay")
 AnnotationAssertion(rdfs:label obo:PASO_0000002 "cell-based assay"@en)
-SubClassOf(obo:PASO_0000002 <http://www.bioassayontology.org/bao#BAO_0000015>)
+EquivalentClasses(obo:PASO_0000002 ObjectIntersectionOf(<http://www.bioassayontology.org/bao#BAO_0000015> ObjectSomeValuesFrom(<http://www.bioassayontology.org/bao#BAO_0000205> <http://www.bioassayontology.org/bao#BAO_0000219>)))
 
 # Class: obo:PASO_0000003 (functional assay)
 
